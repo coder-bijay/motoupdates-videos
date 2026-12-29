@@ -11,7 +11,7 @@ Final videos and post texts for MotoUpdates.
 | Bike | Folder |
 |---|---|
 | KTM 250 Adventure 2026 | [`ktm-250-adventure-2026`](ktm-250-adventure-2026) |
-| Hero Xpulse 210 in Nepal, 2026 | [`xpulse-210-nepal-2026`](xpulse-210-nepal-2026) (new videos coming, do not post the old ones) |
+| Hero Xpulse 210 in Nepal, 2026 | [`xpulse-210-nepal-2026`](xpulse-210-nepal-2026) |
 
 ## Inside every bike folder
 

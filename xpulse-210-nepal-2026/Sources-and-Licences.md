@@ -2,6 +2,7 @@
 
 ## Pictures, music and voice
 - Bike, engine, studio and mountains: 3D models made for this video in Blender. No official or press photos are in the video.
+- KTM clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit must stay in the description.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
@@ -15,5 +16,9 @@
 | Suspension travel 210/205 mm, 41 mm fork | nepaldrives.com, techlekh.com, throttlenepal.com |
 | ABS modes | techlekh.com, autocarindia.com |
 | Mileage 34.2 km/l | bikewale.com test |
+| Warranty 5 years or 70,000 km | heromotocorp.com/en-np/warranty |
+| Service and parts network is wide | techlekh.com |
+| Owner feedback (India): comfort, suspension, mileage; heat, oil leaks, sensor problems, 10+ day display wait | bikewale.com owner reviews, autocarindia.com |
+| KTM 250: 31 PS, quickshifter, tubeless, 14.5 L, 176 kg | autocarindia.com and our KTM video |
 | Three catches | autocarindia.com long-term review |
 | About 440 km range | Calculated: 13 L x 34.2 km/l = 445 km on paper |
