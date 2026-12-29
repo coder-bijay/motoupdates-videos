@@ -6,7 +6,7 @@ When the user talks about making a video, make the whole video without asking fo
 3. Generate every picture, 3D shot, animation, transition, voice, music and sound effect.
 4. Same style as the KTM 250 Adventure video.
 5. Deliver: YouTube 16:9, TikTok and Instagram 9:16, thumbnail, cover, subtitles, title, description, captions, hashtags.
-6. Always include: servicing and warranty, spare parts, owner feedback (without names), and strong points of both bikes: which one for which road and rider.
+6. Always include: servicing and warranty, spare parts, owner feedback (without names), and the bike's own features first. Do not compare at the start. Rivals come only at the end, with price, strong points and which one for which rider. End every video by asking viewers to comment the bike name for the next review.
 7. Match the real bike closely: compare headlight, plate, colours and badges with the maker's pictures first.
 8. No "bike photo" text on screen. Put the channel name as a light watermark. Keep credits in the description.
 9. Natural speech: short sentences, clear pauses, model name said correctly.

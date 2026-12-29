@@ -4,31 +4,36 @@
 Hero Xpulse 210 Price in Nepal 2026: 3 Catches Before You Buy
 
 ## Description
-Hero Xpulse 210 price in Nepal is Rs 6,14,900 (showroom, Hero's Nepal website, December 2026). It has more front suspension travel than the KTM 250 Adventure and costs Rs 1,95,000 less. But it has three catches.
+Hero Xpulse 210 price in Nepal is Rs 6,14,900 (showroom, Hero's Nepal website, December 2026). In this video you get all its features, mileage, service, spare parts, owner feedback and three catches. At the end, you meet its rivals: KTM 250 Adventure, Suzuki V-Strom 250 and Royal Enfield Himalayan 450.
 
-Would you pick the Xpulse 210 or the KTM 250 Adventure? Comment below.
+Which one would you pick? And which bike should we review next? Comment the bike name below.
 
 ⏱ Chapters
-0:00 Xpulse 210 vs KTM 250 Adventure
-0:16 Price in Nepal
-0:32 What changed, engine and gears
-0:59 Suspension and clearance
-1:16 Wheels and brakes
-1:33 ABS modes, seat and weight
-1:54 Display and features
-2:10 Mileage and range
-2:23 Servicing and warranty
-2:41 Spare parts
-2:53 What owners say
-3:11 The 3 catches
-3:28 Xpulse 210 or KTM 250: who should buy which?
+0:00 Hero Xpulse 210
+0:17 Price in Nepal
+0:33 What changed, engine and gears
+1:00 Suspension and clearance
+1:17 Wheels and brakes
+1:34 ABS modes, seat and weight
+1:56 Display and features
+2:13 Mileage and range
+2:26 Servicing and warranty
+2:43 Spare parts
+2:56 What owners say
+3:14 The 3 catches
+3:31 The rivals: KTM 250 Adventure
+3:51 Suzuki V-Strom 250
+4:06 Royal Enfield Himalayan 450
+4:22 Which one should you buy?
 
 🔧 Service and parts
 Hero Nepal lists a warranty of 5 years or 70,000 km for its motorcycles, whichever comes first. You must take every service on time at an authorised workshop. The Xpulse 210 is new in Nepal (June 2026), so ask your showroom which parts are in stock before you buy.
 
-⚖️ Which one for you?
-• Xpulse 210: broken roads, mud, village trails, city rides, a first adventure bike, a smaller budget
-• KTM 250 Adventure: highways, long tours, more power (31 PS), quickshifter, tubeless tyres, 14.5 litre tank
+⚖️ The rivals (showroom prices, December 2026)
+• Hero Xpulse 210, Rs 6,14,900: broken roads, mud, village trails
+• KTM 250 Adventure, Rs 8,09,900: fast highways, 31 PS, quickshifter, tubeless tyres
+• Suzuki V-Strom 250 SX, Rs 6,25,900: city and highway comfort, tubeless tyres
+• Royal Enfield Himalayan 450, from Rs 10,13,000: long tours, 40 PS, 17 litre tank
 
 🏍 Xpulse 210 key specs
 • Engine: 210 cc, liquid cooled, 4 valves, DOHC
@@ -51,16 +56,17 @@ TechLekh, Nepal Drives, Throttle Nepal (price and specs in Nepal)
 Hero Nepal warranty page: https://www.heromotocorp.com/en-np/warranty
 BikeWale (mileage test and owner reviews from India), Autocar India (long-term review)
 
-The Xpulse in this video is computer-made (3D) and the voice is AI-generated. Not sponsored by Hero or KTM.
+The Xpulse in this video is computer-made (3D) and the voice is AI-generated. Not sponsored by any brand.
+Photos: "2022 Suzuki V-Strom SX 250" by オーバードライブ83 (https://commons.wikimedia.org/wiki/File:2022_Suzuki_V-Strom_SX_250_(20221105).jpg) and "Royal Enfield Himalayan 450 Mana Black" by MotorideSA (https://commons.wikimedia.org/wiki/File:Royal_Enfield_Himalayan_450_Mana_Black.jpg), both CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), resized.
 KTM clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.
 
 #Xpulse210 #HeroXpulse210 #BikePriceInNepal
 
 ## Tags
-xpulse 210, hero xpulse 210, xpulse 210 price in nepal, hero xpulse 210 nepal, xpulse 210 review, xpulse 210 mileage, xpulse 210 vs ktm 250 adventure, xpulse 210 top speed, xpulse 210 features, xpulse 210 seat height, xpulse 210 service cost, xpulse 210 spare parts, xpulse 210 owner review, adventure bike nepal, best adventure bike in nepal, bike price in nepal 2026, hero bike price in nepal, moto updates
+xpulse 210, hero xpulse 210, xpulse 210 price in nepal, hero xpulse 210 nepal, xpulse 210 review, xpulse 210 mileage, xpulse 210 vs ktm 250 adventure, xpulse 210 vs v strom 250, xpulse 210 vs himalayan 450, xpulse 210 top speed, xpulse 210 features, xpulse 210 seat height, xpulse 210 service cost, xpulse 210 spare parts, xpulse 210 owner review, adventure bike nepal, best adventure bike in nepal, bike price in nepal 2026, hero bike price in nepal, moto updates
 
 ## Pinned comment
-Xpulse 210 or KTM 250 Adventure? Tell me which one, and where you ride. 👇
+A) Xpulse 210, B) KTM 250, C) V-Strom 250 or D) Himalayan 450? Tell me which one, and where you ride. 👇 And comment the bike name you want us to review next!
 
 ## Upload settings
 - Thumbnail: Thumbnail.jpg
