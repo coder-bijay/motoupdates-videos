@@ -9,8 +9,9 @@ Suzuki V-Strom 250 SX in Nepal: Rs 6,25,900 🇳🇵 Buy or skip?
 ✅ Made for highways and long rides
 ✅ 36 km/l in a long-term test
 ✅ Alloy wheels, tubeless tyres
-🔧 Ask for the nearest service centre and the warranty in writing
-⚠️ Weak off-road, front brake with little feel, basic display
+✅ Bluetooth with call alerts and navigation
+🔧 Ask for the nearest service centre and the warranty (up to 5 years) in writing
+⚠️ Weak off-road, front brake with little feel, display without colour
 
 ▶️ Full video with service, spare parts and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇

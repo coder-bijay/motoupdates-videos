@@ -11,9 +11,10 @@
 ## Facts (checked December 2026)
 | Fact | Source |
 |---|---|
-| Price Rs 6,25,900 | V-Strom content guide (Suzuki Nepal website), throttlenepal.com |
-| Engine, power, torque, weight, seat, clearance, tank, tyres, ABS | throttlenepal.com |
-| Oil cooled, 2 valves, SOHC, LED lights, USB, no Bluetooth in Nepal, imported built from India | techlekh.com |
+| Price Rs 6,25,900 | Suzuki Nepal: https://suzukimotorcycle.com.np/product/v-strom-sx-250/ |
+| Engine (4 valves, SOHC, oil cooled), power, torque, weight, seat, clearance, tank, tyres, ABS, LED, USB | Suzuki Nepal product page and brochure |
+| Bluetooth (Suzuki Ride Connect), call, SMS and WhatsApp alerts, turn-by-turn navigation, warranty cover up to 5 years | Suzuki Nepal brochure: https://suzukimotorcycle.com.np/wp-content/uploads/2026/05/V-Strom-Brochure-Nepal_compressed-1_compressed.pdf |
+| Imported built from India | techlekh.com |
 | Mileage 36 km/l, 13 hour day, 10,000+ km without a breakdown, pads nearly finished at 6,000 km, footpeg broke after a jump, strong mid-range | bikewale.com long-term review |
 | Suspension better for roads than off-road | autocarindia.com, bikewale.com |
 | Owner feedback (India), 40 day parts wait, chain oil every 500 km | V-Strom content guide (owner comments) |
@@ -22,4 +23,6 @@
 | Himalayan 450: from Rs 10,13,000, 40 PS, 17 L, 196 kg | throttlenepal.com |
 | About 430 km range | Calculated: 12 L x 36 km/l = 432 km on paper |
 
-Not in the video on purpose: suspension travel (sources disagree, 120 or 150 mm), number of service centres, and warranty years in Nepal (not confirmed).
+Not in the video on purpose: suspension travel and number of service centres.
+
+Note: techlekh.com (December 2025) and autoncell.com say the Nepal bike has no Bluetooth. We follow the newer, official Suzuki Nepal brochure (2026), and tell viewers to test it before paying.

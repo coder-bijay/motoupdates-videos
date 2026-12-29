@@ -13,6 +13,7 @@ When the user talks about making a video, make the whole video without asking fo
 10. Show the exact model and colour (example: blue Xpulse 210, not the 200).
 11. TikTok and Instagram: slow and smooth, few topics, whole-phrase captions, and near the end send viewers to the full YouTube video. Never rush it.
 12. Rivals must be our own generated 3D bikes, not photos. Be fair to every rival (the V-Strom is a highway tourer, not only a city bike).
+13. Check every feature against the maker's own Nepal website and brochure first. If the official source cannot be opened, tell the user the fact is not confirmed.
 
 ## Folders
 One folder per bike. Every bike folder has the same layout:

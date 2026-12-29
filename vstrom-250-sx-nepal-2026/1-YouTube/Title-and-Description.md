@@ -19,19 +19,19 @@ Which one would you pick? And which bike should we review next? Comment the bike
 0:56 Comfort
 1:08 Seat height, weight and clearance
 1:28 Suspension, wheels and brakes
-1:53 Display and features
-2:09 Mileage and range
-2:22 Servicing and warranty
-2:38 Spare parts
-2:49 What owners say
-3:07 The 3 weak points
-3:26 The rivals: Hero Xpulse 210
-3:47 KTM 250 Adventure
-4:00 Royal Enfield Himalayan 450
-4:16 Which one should you buy?
+1:53 Display, Bluetooth and features
+2:16 Mileage and range
+2:29 Servicing and warranty
+2:49 Spare parts
+3:00 What owners say
+3:18 The 3 weak points
+3:38 The rivals: Hero Xpulse 210
+3:59 KTM 250 Adventure
+4:13 Royal Enfield Himalayan 450
+4:28 Which one should you buy?
 
 🔧 Service and parts
-A showroom is not always a workshop. Before you buy, ask where your nearest Suzuki service centre is, which parts are in stock, and get the warranty years and kilometres in writing. One owner reported waiting up to 40 days for parts.
+A showroom is not always a workshop. Suzuki Nepal's brochure says warranty cover of up to 5 years. Before you buy, ask where your nearest Suzuki service centre is, which parts are in stock, and get the warranty years and kilometres in writing. Some older reports say Nepal bikes had no Bluetooth, but the current Suzuki Nepal brochure lists it, so pair your phone and test it before you pay. One owner reported waiting up to 40 days for parts.
 
 ⚖️ The rivals (showroom prices, December 2026)
 • Suzuki V-Strom 250 SX, Rs 6,25,900: highways, long comfortable rides, daily use, tubeless tyres
@@ -40,7 +40,7 @@ A showroom is not always a workshop. Before you buy, ask where your nearest Suzu
 • Royal Enfield Himalayan 450, from Rs 10,13,000: big tours with luggage, 40 PS, 17 litre tank
 
 🏍 V-Strom 250 SX key specs
-• Engine: 249 cc single, oil cooled, 2 valves, SOHC
+• Engine: 249 cc single, oil cooled, 4 valves, SOHC
 • Power: 26.5 PS
 • Torque: 22.2 Nm
 • Gearbox: 6-speed
@@ -50,12 +50,15 @@ A showroom is not always a workshop. Before you buy, ask where your nearest Suzu
 • Tank: 12 litres
 • Brakes: disc front and rear, dual channel ABS (no off-road mode)
 • Tyres: 100/90-19 front, 140/70-17 rear, tubeless, alloy wheels
-• Display: digital, no Bluetooth on the Nepal model, USB charging port
+• Display: digital LCD with Bluetooth (Suzuki Ride Connect): call, SMS and WhatsApp alerts, turn-by-turn navigation. Missed call alert and caller ID work on Android only
+• USB charging port
+• Warranty cover: up to 5 years (Suzuki Nepal brochure, terms apply)
 
 Prices can change. Please confirm with your nearest Suzuki showroom before you buy. Registration and insurance are extra. Mileage is from a long-term test in India. The 430 km range is calculated: 12 litres x 36 km/l.
 
 📌 Sources
-Suzuki Nepal, Throttle Nepal (https://throttlenepal.com/bikes/suzuki/vstrom-sx-250/), TechLekh (https://techlekh.com/suzuki-vstrom-sx-250-price-nepal/)
+Suzuki Nepal product page (https://suzukimotorcycle.com.np/product/v-strom-sx-250/) and brochure (https://suzukimotorcycle.com.np/wp-content/uploads/2026/05/V-Strom-Brochure-Nepal_compressed-1_compressed.pdf)
+Throttle Nepal (https://throttlenepal.com/bikes/suzuki/vstrom-sx-250/), TechLekh (https://techlekh.com/suzuki-vstrom-sx-250-price-nepal/)
 BikeWale 10,000 km long-term review (https://www.bikewale.com/expert-reviews/suzuki-vstrom-sx-10000km-longterm-review), BikeWale owner reviews from India, Autocar India (long-term review)
 
 The Xpulse, V-Strom and Himalayan in this video are computer-made (3D) and the voice is AI-generated. Small details can differ from the real bikes. Not sponsored by any brand.
