@@ -6,27 +6,22 @@ Final videos and post texts for MotoUpdates.
 - TikTok: https://www.tiktok.com/@moto_updates_official
 - Instagram: https://www.instagram.com/moto_updates_official/
 
-## KTM 250 Adventure 2026
+## Bikes
 
-Folder: [`ktm-250-adventure-2026`](ktm-250-adventure-2026)
+| Bike | Folder |
+|---|---|
+| KTM 250 Adventure 2026 | [`ktm-250-adventure-2026`](ktm-250-adventure-2026) |
+| Hero Xpulse 210 in Nepal, 2026 | [`xpulse-210-nepal-2026`](xpulse-210-nepal-2026) (new videos coming, do not post the old ones) |
 
-| App | Video | Text to paste |
-|---|---|---|
-| YouTube | `1-YOUTUBE-KTM-250.mp4` | `YouTube-Post-Text.md`, plus `YOUTUBE-Thumbnail.png` and `YouTube-Subtitles.srt` |
-| TikTok | `2-TIKTOK-KTM-250.mp4` | TikTok part of `TikTok-Instagram-Post-Text.md` |
-| Instagram Reel | `3-INSTAGRAM-KTM-250.mp4` | Instagram part of `TikTok-Instagram-Post-Text.md` |
+## Inside every bike folder
 
-## Hero Xpulse 210 in Nepal, 2026
+| Folder | What is inside |
+|---|---|
+| `1-YouTube` | Video, thumbnail, subtitles, title, description, tags and pinned comment |
+| `2-TikTok` | Video, cover, caption and hashtags |
+| `3-Instagram` | Video, cover, caption and hashtags |
 
-Folder: [`xpulse-210-nepal-2026`](xpulse-210-nepal-2026)
-
-| App | Video | Text to paste |
-|---|---|---|
-| YouTube | `1-YOUTUBE-XPULSE-210.mp4` | `YouTube-Post-Text.md`, plus `YouTube-Thumbnail.jpg` and `YouTube-Subtitles.srt` |
-| TikTok | `2-TIKTOK-INSTAGRAM-XPULSE-210.mp4` | TikTok part of `TikTok-Instagram-Post-Text.md`, cover `TikTok-Cover.jpg` |
-| Instagram Reel | `2-TIKTOK-INSTAGRAM-XPULSE-210.mp4` | Instagram part of `TikTok-Instagram-Post-Text.md`, cover `TikTok-Cover.jpg` |
-
-Credits and sources: `Sources-and-Licences.md` in the folder. Not sponsored by Hero.
+`Sources-and-Licences.md` in each bike folder lists the credits. Keep the credits in the description when you post.
 
 ## Credits (KTM 250 Adventure)
 

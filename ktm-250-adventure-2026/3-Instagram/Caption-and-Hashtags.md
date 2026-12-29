@@ -1,11 +1,6 @@
-# TikTok and Instagram post text
+# Instagram: KTM 250 Adventure 2026
 
-**TikTok caption:**
-
-KTM 250 Adventure 2026: Rs 8,09,900 ex-showroom in Nepal. About 2 lakh less than a Himalayan 450. Which one would you buy? Real bike photo: Dathan Days (YouTube, CC BY), edited into 3D scenes. Display shot is 3D, parts by Denis_M (Sketchfab, CC BY 4.0), modified. Like, share and follow Moto Updates.
-#ktm250adventure #ktm #nepal #bikelover #fyp
-
-**Instagram caption:**
+## Copy this caption
 
 KTM 250 Adventure 2026 in Nepal 🏍️
 Price: Rs 8,09,900 ex-showroom (listings checked December 2026, confirm with your KTM showroom)
@@ -22,5 +17,7 @@ Real bike photo: a frame from "2025 KTM 250 Adventure: The Lightweight Explorer 
 The display close-up is a 3D illustration. Its handlebar parts are based on "Honda CB500f Scrambler (Custom)" by Denis_M (sketchfab.com/3d-models/a50d882468854f05bd559fe878914d54), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified.
 
 #ktm250adventure #ktmnepal #nepal #bikelovers #reels
+
+## Before you post
 
 **When you upload:** turn on the AI-generated content label, because the voice is computer made and the bike photo was edited into 3D scenes.
