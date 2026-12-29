@@ -1,4 +1,4 @@
-# Instagram: Hero Xpulse 210 in Nepal
+# Instagram: Hero Xpulse 210 in Nepal, 2026
 
 ## Copy this caption
 
@@ -14,9 +14,9 @@ Hero Xpulse 210 in Nepal: Rs 6,14,900 🇳🇵
 ▶️ Full video with service, spare parts and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name.
 
-Showroom price from Hero's Nepal website, December 2026. Please confirm before you buy. 3D bike, AI voice, not sponsored.
+Showroom price from Hero's Nepal website, December 2026. Please confirm before you buy. 3D bike. Not sponsored.
 
-#xpulse210 #heroxpulse210 #nepal #bikenepal #motoupdates
+#xpulse210 #heroxpulse #nepal #bikelovers #reels
 
 ## Before you post
 

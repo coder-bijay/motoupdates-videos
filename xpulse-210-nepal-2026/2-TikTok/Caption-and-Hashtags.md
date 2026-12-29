@@ -1,4 +1,4 @@
-# TikTok: Hero Xpulse 210 in Nepal
+# TikTok: Hero Xpulse 210 in Nepal, 2026
 
 ## Copy this caption
 
@@ -6,7 +6,7 @@ Hero Xpulse 210 in Nepal: Rs 6,14,900 🇳🇵 Made for broken roads: 210 mm sus
 ▶️ Full video with service, spare parts and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name 👇
 
-#xpulse210 #heroxpulse #nepal #bikelover #motoupdates
+#xpulse210 #heroxpulse #nepal #bikelover #fyp
 
 ## Before you post
 
