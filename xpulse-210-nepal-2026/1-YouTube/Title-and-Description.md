@@ -23,17 +23,17 @@ Which one would you pick? And which bike should we review next? Comment the bike
 3:14 The 3 catches
 3:31 The rivals: KTM 250 Adventure
 3:51 Suzuki V-Strom 250
-4:06 Royal Enfield Himalayan 450
-4:22 Which one should you buy?
+4:07 Royal Enfield Himalayan 450
+4:23 Which one should you buy?
 
 🔧 Service and parts
 Hero Nepal lists a warranty of 5 years or 70,000 km for its motorcycles, whichever comes first. You must take every service on time at an authorised workshop. The Xpulse 210 is new in Nepal (June 2026), so ask your showroom which parts are in stock before you buy.
 
 ⚖️ The rivals (showroom prices, December 2026)
 • Hero Xpulse 210, Rs 6,14,900: broken roads, mud, village trails
-• KTM 250 Adventure, Rs 8,09,900: fast highways, 31 PS, quickshifter, tubeless tyres
-• Suzuki V-Strom 250 SX, Rs 6,25,900: city and highway comfort, tubeless tyres
-• Royal Enfield Himalayan 450, from Rs 10,13,000: long tours, 40 PS, 17 litre tank
+• KTM 250 Adventure, Rs 8,09,900: fast, sporty riding, 31 PS, quickshifter, tubeless tyres
+• Suzuki V-Strom 250 SX, Rs 6,25,900: highways, long comfortable rides, easy in the city too, tubeless tyres
+• Royal Enfield Himalayan 450, from Rs 10,13,000: big tours with luggage, 40 PS, 17 litre tank
 
 🏍 Xpulse 210 key specs
 • Engine: 210 cc, liquid cooled, 4 valves, DOHC
@@ -56,8 +56,7 @@ TechLekh, Nepal Drives, Throttle Nepal (price and specs in Nepal)
 Hero Nepal warranty page: https://www.heromotocorp.com/en-np/warranty
 BikeWale (mileage test and owner reviews from India), Autocar India (long-term review)
 
-The Xpulse in this video is computer-made (3D) and the voice is AI-generated. Not sponsored by any brand.
-Photos: "2022 Suzuki V-Strom SX 250" by オーバードライブ83 (https://commons.wikimedia.org/wiki/File:2022_Suzuki_V-Strom_SX_250_(20221105).jpg) and "Royal Enfield Himalayan 450 Mana Black" by MotorideSA (https://commons.wikimedia.org/wiki/File:Royal_Enfield_Himalayan_450_Mana_Black.jpg), both CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), resized.
+The Xpulse, V-Strom and Himalayan in this video are computer-made (3D) and the voice is AI-generated. Small details can differ from the real bikes. Not sponsored by any brand.
 KTM clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.
 
 #Xpulse210 #HeroXpulse210 #BikePriceInNepal

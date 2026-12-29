@@ -1,9 +1,8 @@
 # Sources and licences
 
 ## Pictures, music and voice
-- Bike, engine, studio and mountains: 3D models made for this video in Blender. No official or press photos are in the video.
+- Xpulse 210, V-Strom 250 SX, Himalayan 450, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video.
 - KTM clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit must stay in the description.
-- Photos: "2022 Suzuki V-Strom SX 250" by オーバードライブ83 (https://commons.wikimedia.org/wiki/File:2022_Suzuki_V-Strom_SX_250_(20221105).jpg) and "Royal Enfield Himalayan 450 Mana Black" by MotorideSA (https://commons.wikimedia.org/wiki/File:Royal_Enfield_Himalayan_450_Mana_Black.jpg), both CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), resized. The credits must stay in the description.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
