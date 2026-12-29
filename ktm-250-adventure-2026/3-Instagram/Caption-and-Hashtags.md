@@ -1,23 +1,32 @@
-# Instagram: KTM 250 Adventure 2026
+# Instagram Reel: KTM 250 Adventure 2026
+
+## Title (first line of the caption)
+KTM 250 Adventure 2026 in Nepal: All Features and Price
 
 ## Copy this caption
 
-KTM 250 Adventure 2026 in Nepal 🏍️
-Price: Rs 8,09,900 ex-showroom (listings checked December 2026, confirm with your KTM showroom)
-31 PS, 25 Nm, 6-speed with quickshifter
-176 kg, 20 kg lighter than the Himalayan 450
-200 / 205 mm suspension travel, 228 mm clearance
-14.5 L tank: Kathmandu to Pokhara and back, on paper
-5-inch display, traction control, off-road ABS
+KTM 250 Adventure 2026 in Nepal: All Features and Price 🏍️🇳🇵
 
-Would you buy it, or save for the Himalayan 450? Tell me below.
-Like, share and follow @moto_updates_official
+💰 Rs 8,09,900 showroom price (KTM Nepal, checked 29 December 2026)
+✅ 31 PS, 25 Nm, 6 gears with quickshifter
+✅ About 20 kg lighter than the Himalayan 450
+✅ 200 mm front and 205 mm rear suspension travel
+✅ 14.5 L tank: Kathmandu to Pokhara and back, on paper
+✅ 5-inch display, traction control, off-road ABS
 
-Real bike photo: a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence. Changes made: bike cut out, front end (handlebar area, screen, headlight, fork, fender) redrawn so it points straight, both wheels, brake discs and lower exhaust redrawn, parts animated, depth and lighting added, new background. Not sponsored by KTM. Mileage figures: Autocar India.
-The display close-up is a 3D illustration. Its handlebar parts are based on "Honda CB500f Scrambler (Custom)" by Denis_M (sketchfab.com/3d-models/a50d882468854f05bd559fe878914d54), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified.
+▶️ For all the details, watch the full video on our YouTube channel: MotoUpdatesOfficial (link in bio)
 
-#ktm250adventure #ktmnepal #nepal #bikelovers #reels
+Would you buy it, or save for the Himalayan 450? Comment below 👇
+Which bike should we review next? Comment the bike name.
+
+Please confirm the price with your KTM showroom. AI voice. Not sponsored.
+
+Credits: Bike photo from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (youtube.com/watch?v=2tvzA9gQvWE), CC BY 3.0 (creativecommons.org/licenses/by/3.0), edited and animated. Display parts based on "Honda CB500f Scrambler (Custom)" by Denis_M (sketchfab.com/3d-models/a50d882468854f05bd559fe878914d54), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified.
+
+#ktm250adventure #ktmnepal #bikenepal #adventurebike #motoupdates
 
 ## Before you post
-
-**When you upload:** turn on the AI-generated content label, because the voice is computer made and the bike photo was edited into 3D scenes.
+- Put the YouTube link in your Instagram bio: https://www.youtube.com/@MotoUpdatesOfficial (links in captions can't be tapped)
+- Cover: Cover.png
+- Turn ON the AI info label
+- Check first that this Reel is not already on @moto_updates_official
