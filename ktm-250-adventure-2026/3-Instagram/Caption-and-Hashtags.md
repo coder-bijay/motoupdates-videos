@@ -23,7 +23,7 @@ Please confirm the price with your KTM showroom. AI voice. Not sponsored.
 
 Credits: Bike photo from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (youtube.com/watch?v=2tvzA9gQvWE), CC BY 3.0 (creativecommons.org/licenses/by/3.0), edited and animated. Display parts based on "Honda CB500f Scrambler (Custom)" by Denis_M (sketchfab.com/3d-models/a50d882468854f05bd559fe878914d54), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified.
 
-#ktm250adventure #ktmnepal #bikenepal #adventurebike #motoupdates
+#ktm250adventure #ktm #nepal #bikelovers #reels
 
 ## Before you post
 - Put the YouTube link in your Instagram bio: https://www.youtube.com/@MotoUpdatesOfficial (links in captions can't be tapped)
