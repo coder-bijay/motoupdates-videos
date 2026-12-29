@@ -64,8 +64,7 @@ CHAPTERS
 5:38 Which version to buy, and verdict
 
 GOOD TO KNOW
-- The bikes you see are 3D models made by us. They are not photos, and small details can be different from the real bike.
-- The voice is made with AI.
+- The Himalayan, KTM 390, V-Strom and Xpulse you see are 3D models made by us. Small details can be different from the real bike.
 - This video is not sponsored.
 - Mileage (28.6 km/l) is from a long-term magazine test in India. 480 km is our calculation, not a test.
 - Owner feedback is from India. It is not from owners in Nepal.
@@ -78,9 +77,6 @@ KTM Nepal: https://ktmnepal.com/adventure
 Suzuki Nepal: https://suzukimotorcycle.com.np
 Hero Nepal: https://www.heromotocorp.com/en-np
 
-CREDITS
-KTM 250 clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.
-
 Which one is yours? And which bike should we review next? Comment the bike name.
 
 #Himalayan450 #RoyalEnfieldNepal #MotoUpdates #BikeReviewNepal #Himalayan450Nepal #BikePriceNepal #AdventureBike #RoyalEnfield #KTM390Adventure #NepalBikes
@@ -92,3 +88,6 @@ himalayan 450 nepal, himalayan 450 price in nepal, royal enfield himalayan 450 r
 # Pinned comment
 
 Which Himalayan 450 colour would you pick? And which bike should we review next? Write the bike name below.
+
+CREDITS
+KTM 250 clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.

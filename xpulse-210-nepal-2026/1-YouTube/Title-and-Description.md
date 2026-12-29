@@ -59,7 +59,7 @@ TechLekh, Nepal Drives, Throttle Nepal (price and specs in Nepal)
 Hero Nepal warranty page: https://www.heromotocorp.com/en-np/warranty
 BikeWale (mileage test and owner reviews from India), Autocar India (long-term review)
 
-The Xpulse, V-Strom and Himalayan in this video are 3D models. Small details can differ from the real bikes. Not sponsored by any brand.
+The Xpulse, V-Strom and Himalayan in this video are 3D models. Small details can differ from the real bikes. Not sponsored.
 KTM clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.
 
 #Xpulse210 #HeroXpulse210 #BikePriceInNepal #BikeReviewNepal #AdventureBike #MotoUpdates

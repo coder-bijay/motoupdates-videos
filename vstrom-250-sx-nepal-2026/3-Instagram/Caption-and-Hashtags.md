@@ -16,7 +16,7 @@ Suzuki V-Strom 250 SX in Nepal: Rs 6,25,900 🇳🇵 Buy or skip?
 ▶️ Full video with service, spare parts and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Showroom price, December 2026. Please confirm before you buy. 3D bike, AI voice, not sponsored.
+Showroom price, December 2026. Please confirm before you buy. 3D bike. Not sponsored.
 
 #vstrom250sx #suzukinepal #bikenepal #touringnepal #motoupdates
 

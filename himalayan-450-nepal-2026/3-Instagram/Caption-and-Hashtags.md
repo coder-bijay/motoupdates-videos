@@ -22,7 +22,7 @@ Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 ▶️ Full video with service, warranty and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Please confirm the price before you buy. 3D bike, AI voice, not sponsored.
+Please confirm the price before you buy. 3D bike. Not sponsored.
 
 #himalayan450 #royalenfieldnepal #bikenepal #touringnepal #motoupdates
 

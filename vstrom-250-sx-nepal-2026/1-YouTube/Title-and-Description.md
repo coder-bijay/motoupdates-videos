@@ -64,7 +64,7 @@ Royal Enfield Himalayan 450 price: https://throttlenepal.com/bikes/royal-enfield
 Throttle Nepal (https://throttlenepal.com/bikes/suzuki/vstrom-sx-250/), TechLekh (https://techlekh.com/suzuki-vstrom-sx-250-price-nepal/)
 BikeWale 10,000 km long-term review (https://www.bikewale.com/expert-reviews/suzuki-vstrom-sx-10000km-longterm-review), BikeWale owner reviews from India, Autocar India (long-term review)
 
-The Xpulse, V-Strom and Himalayan in this video are computer-made (3D) and the voice is AI-generated. Small details can differ from the real bikes. Not sponsored by any brand.
+The Xpulse, V-Strom and Himalayan in this video are 3D models. Small details can differ from the real bikes. Not sponsored.
 KTM clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.
 
 #VStrom250SX #SuzukiNepal #BikePriceInNepal

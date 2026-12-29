@@ -3,7 +3,7 @@
 ## Pictures, music and voice
 - Himalayan 450 (all six versions), V-Strom 250 SX, Xpulse 210, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. Royal Enfield's own pictures were used only to check shape and colours.
 - KTM 250 clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit must stay in the description.
-- KTM 390 Adventure: shown with text and numbers only. We have no 3D model of it.
+- KTM 390 Adventure: our own 3D model, made in Blender. KTM Nepal's pictures were used only to check shape and colours.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
