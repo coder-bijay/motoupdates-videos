@@ -19,8 +19,8 @@
 | Warranty 5 years or 70,000 km | heromotocorp.com/en-np/warranty |
 | Service and parts network is wide | techlekh.com |
 | Owner feedback (India): comfort, suspension, mileage; heat, oil leaks, sensor problems, 10+ day display wait | bikewale.com owner reviews, autocarindia.com |
-| KTM 250: 31 PS, quickshifter, tubeless, 14.5 L, 176 kg | autocarindia.com and our KTM video |
-| V-Strom 250 SX: Rs 6,25,900, tubeless, comfort, weaker on bad roads | throttlenepal.com, autocarindia.com, bikewale.com |
+| KTM 250: 31 PS, quickshifter, tubeless, 14.5 L, 176 kg | ktmnepal.com/adventure (Rs 8,09,900, 31 PS), autocarindia.com |
+| V-Strom 250 SX: Rs 6,25,900, tubeless, comfort, weaker on bad roads | suzukimotorcycle.com.np, autocarindia.com, bikewale.com |
 | Himalayan 450: from Rs 10,13,000, 40 PS, 17 L, 196 kg | throttlenepal.com |
 | Three catches | autocarindia.com long-term review |
 | About 440 km range | Calculated: 13 L x 34.2 km/l = 445 km on paper |

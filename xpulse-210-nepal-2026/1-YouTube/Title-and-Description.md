@@ -48,10 +48,13 @@ Hero Nepal lists a warranty of 5 years or 70,000 km for its motorcycles, whichev
 • Brakes: 276 mm front disc, 220 mm rear disc, dual channel ABS with 3 modes
 • Tyres: 90/90-21 front, 120/80-18 rear (with tubes)
 
-Prices can change. Please confirm with your nearest Hero showroom before you buy. Registration and insurance are extra.
+Prices checked on 29 December 2026. Prices can change. Please confirm with your nearest Hero showroom before you buy. Registration and insurance are extra.
 
 📌 Sources
 Hero Nepal: https://www.heromotocorp.com/en-np/products/premium/xpulse-210
+KTM Nepal: https://ktmnepal.com/adventure
+Suzuki Nepal: https://suzukimotorcycle.com.np/product/v-strom-sx-250/
+Royal Enfield Himalayan 450 price: https://throttlenepal.com/bikes/royal-enfield/himalayan-450/
 TechLekh, Nepal Drives, Throttle Nepal (price and specs in Nepal)
 Hero Nepal warranty page: https://www.heromotocorp.com/en-np/warranty
 BikeWale (mileage test and owner reviews from India), Autocar India (long-term review)
