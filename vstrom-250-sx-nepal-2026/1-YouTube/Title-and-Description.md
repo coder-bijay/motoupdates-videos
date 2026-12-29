@@ -54,10 +54,13 @@ A showroom is not always a workshop. Suzuki Nepal's brochure says warranty cover
 • USB charging port
 • Warranty cover: up to 5 years (Suzuki Nepal brochure, terms apply)
 
-Prices can change. Please confirm with your nearest Suzuki showroom before you buy. Registration and insurance are extra. Mileage is from a long-term test in India. The 430 km range is calculated: 12 litres x 36 km/l.
+Prices checked on 29 December 2026. Prices can change. Please confirm with your nearest Suzuki showroom before you buy. Registration and insurance are extra. Mileage is from a long-term test in India. The 430 km range is calculated: 12 litres x 36 km/l.
 
 📌 Sources
 Suzuki Nepal product page (https://suzukimotorcycle.com.np/product/v-strom-sx-250/) and brochure (https://suzukimotorcycle.com.np/wp-content/uploads/2026/05/V-Strom-Brochure-Nepal_compressed-1_compressed.pdf)
+Hero Nepal: https://www.heromotocorp.com/en-np/products/premium/xpulse-210
+KTM Nepal: https://ktmnepal.com/adventure
+Royal Enfield Himalayan 450 price: https://throttlenepal.com/bikes/royal-enfield/himalayan-450/
 Throttle Nepal (https://throttlenepal.com/bikes/suzuki/vstrom-sx-250/), TechLekh (https://techlekh.com/suzuki-vstrom-sx-250-price-nepal/)
 BikeWale 10,000 km long-term review (https://www.bikewale.com/expert-reviews/suzuki-vstrom-sx-10000km-longterm-review), BikeWale owner reviews from India, Autocar India (long-term review)
 
