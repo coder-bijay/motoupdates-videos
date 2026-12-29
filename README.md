@@ -13,6 +13,7 @@ Final videos and post texts for MotoUpdates.
 | KTM 250 Adventure 2026 | [`ktm-250-adventure-2026`](ktm-250-adventure-2026) |
 | Hero Xpulse 210 in Nepal, 2026 | [`xpulse-210-nepal-2026`](xpulse-210-nepal-2026) |
 | Suzuki V-Strom 250 SX in Nepal, 2026 | [`vstrom-250-sx-nepal-2026`](vstrom-250-sx-nepal-2026) |
+| Royal Enfield Himalayan 450 in Nepal, 2026 | [`himalayan-450-nepal-2026`](himalayan-450-nepal-2026) |
 
 ## Inside every bike folder
 
@@ -20,7 +21,7 @@ Final videos and post texts for MotoUpdates.
 |---|---|
 | `1-YouTube` | Video, thumbnail, subtitles, title, description, tags and pinned comment |
 | `2-TikTok` | Video, cover, caption and hashtags |
-| `3-Instagram` | Video, cover, caption and hashtags |
+| `3-Instagram` | Instagram version of the video (all text inside the visible area), cover, caption and hashtags |
 
 `Sources-and-Licences.md` in each bike folder lists the credits. Keep the credits in the description when you post.
 

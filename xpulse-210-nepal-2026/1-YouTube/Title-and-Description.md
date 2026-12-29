@@ -54,7 +54,7 @@ Prices checked on 29 December 2026. Prices can change. Please confirm with your 
 Hero Nepal: https://www.heromotocorp.com/en-np/products/premium/xpulse-210
 KTM Nepal: https://ktmnepal.com/adventure
 Suzuki Nepal: https://suzukimotorcycle.com.np/product/v-strom-sx-250/
-Royal Enfield Himalayan 450 price: https://throttlenepal.com/bikes/royal-enfield/himalayan-450/
+Royal Enfield Nepal: https://www.royalenfield.com/np/en/motorcycles/new-himalayan/
 TechLekh, Nepal Drives, Throttle Nepal (price and specs in Nepal)
 Hero Nepal warranty page: https://www.heromotocorp.com/en-np/warranty
 BikeWale (mileage test and owner reviews from India), Autocar India (long-term review)
