@@ -15,8 +15,7 @@
 | KTM 390 Enduro R: Rs 10,84,900, 165 kg, 9 L. KTM 250 Adventure: Rs 8,09,900, 31 PS | KTM Nepal |
 | Showrooms from Dhangadhi to Birtamode | KTM Nepal dealer list |
 | S version: 830 mm seat, 237 mm clearance, 200/205 mm travel, 21/17 inch, tubeless spokes | KTM India specs and Indian magazine tests |
-| R version: 870 mm seat, 272 mm clearance, 230 mm travel, 21/18 inch, tubes | ktm.com |
-| R version reported for Nepal in October 2025, first price Rs 10,74,900 | techlekh.com, autoxnepal.com |
+| Older price Rs 10,74,900 | techlekh.com, autoxnepal.com |
 | 0 to 100 in 5.8 s, 26.94 km/l city, 35.5 km/l highway | autocarindia.com test (S version, India) |
 | New 349 cc version in India since April 2026 | Indian magazines |
 | Service: 1,000 km, then 10,000 km or 1 year, valves at 20,000 km | maintenanceschedule.com, from KTM's manual |
@@ -30,10 +29,10 @@
 | Xpulse 210: Rs 6,14,900 | Hero Nepal |
 
 ## Not confirmed, and said so in the video
-- Which version (S or R) KTM Nepal delivers today. Its spec table matches the S, its own video shows the R.
 - If the recalls apply to bikes in Nepal
 - Nepal warranty terms, and waiting time for spare parts
 
 ## Not confirmed, so not claimed
+- KTM Nepal's page does not print the letter S. Its numbers match the S, so the video shows the S. Some websites and KTM Nepal's own video show the R.
 - Service cost and free services in Nepal
 - If the bike is assembled in Nepal or imported

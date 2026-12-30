@@ -9,10 +9,8 @@ KTM 390 Adventure in Nepal: is it worth Rs 11,39,900? 🇳🇵
 ✅ Traction control, cornering ABS and cruise control
 ✅ 5-inch colour screen with navigation, music and calls
 ✅ 27 km/l in the city (test in India), about 390 km on one tank on paper
-
-⚠️ Check before you pay: read the rear tyre
-• 17 inch = S version: 830 mm seat, tubeless tyres
-• 18 inch = R version: 870 mm seat, better off-road, tyres need tubes
+✅ 21-inch front wheel, tubeless tyres
+✅ 830 mm seat, 237 mm ground clearance
 
 👎 Weak points: tall, hard seat, vibration in the footpegs
 
