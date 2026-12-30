@@ -15,7 +15,7 @@
 | Six versions and their showroom prices | Royal Enfield Nepal: https://www.royalenfield.com/np/en/motorcycles/new-himalayan/ |
 | Rally version (Mana Black): tubeless spoke wheels, hand guards, rally mudguards | Royal Enfield Nepal, same page |
 | Rally version: one-piece seat, same engine as the others | en.meroauto.com, June 2026 |
-| 452 cc, twin cam, water cooled, 40.02 PS, 40 Nm, 6 gears, slip and assist clutch | Royal Enfield spec sheet: https://www.royalenfield.com/content/dam/open-pdf/royal_enfield_himalayan_450_technical_specifications.pdf |
+| 452 cc, twin cam, liquid cooled, 40.02 PS, 40 Nm, 6 gears, slip and assist clutch | Royal Enfield spec sheet: https://www.royalenfield.com/content/dam/open-pdf/royal_enfield_himalayan_450_technical_specifications.pdf |
 | 200 mm travel, 224 mm clearance, 825 to 845 mm seat (low seat from 805), 196 kg, 17 L, 320 and 270 mm discs, tubes on standard wheels, USB-C | Royal Enfield spec sheet |
 | Ride modes: Performance and Eco, rear ABS on or off in both | Royal Enfield Nepal owner's manual |
 | Service schedule, oil change, chain care | Royal Enfield Nepal owner's manual: https://www.royalenfield.com/content/dam/royal-enfield/nepal/support/owners-manual/pdf/re-himalayan-450-owners-manual-english.pdf |

@@ -12,7 +12,7 @@ Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 • Hanle Black: Rs 10,59,000
 • Mana Black (Rally): Rs 10,80,000
 
-✅ 452 cc, 40 PS, 6 gears, water cooled
+✅ 452 cc, 40 PS, 6 gears, liquid cooled
 ✅ 200 mm wheel travel, calm on broken roads
 ✅ Round colour display with Google Maps
 ✅ 28.6 km/l in a long-term test in India, about 480 km per tank on paper
@@ -22,9 +22,9 @@ Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 ▶️ Full video with service, warranty and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Please confirm the price before you buy. 3D bike. Not sponsored.
+Please confirm the price before you buy. Not sponsored.
 
-#himalayan450 #royalenfieldnepal #bikenepal #touringnepal #motoupdates
+#himalayan450 #royalenfieldnepal #nepal #bikersofinstagram #reels
 
 ## Before you post
 

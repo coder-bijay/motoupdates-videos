@@ -22,7 +22,7 @@ Suzuki V-Strom 250 SX: Rs 6,25,900
 Hero Xpulse 210: Rs 6,14,900
 
 MAIN SPECS
-Engine: 452 cc, single cylinder, twin cam, water cooled
+Engine: 452 cc, single cylinder, twin cam, liquid cooled
 Power: 40.02 PS at 8,000 rpm
 Torque: 40 Nm at 5,500 rpm
 Gears: 6
