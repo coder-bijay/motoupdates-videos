@@ -15,6 +15,7 @@ Final videos and post texts for MotoUpdates.
 | Suzuki V-Strom 250 SX in Nepal, 2026 | [`vstrom-250-sx-nepal-2026`](vstrom-250-sx-nepal-2026) |
 | Royal Enfield Himalayan 450 in Nepal, 2026 | [`himalayan-450-nepal-2026`](himalayan-450-nepal-2026) |
 | KTM 390 Adventure in Nepal, 2026 | [`ktm-390-adventure-nepal-2026`](ktm-390-adventure-nepal-2026) |
+| CFMOTO 450MT in Nepal, 2026 | [`cfmoto-450mt-nepal-2026`](cfmoto-450mt-nepal-2026) |
 
 ## Inside every bike folder
 
