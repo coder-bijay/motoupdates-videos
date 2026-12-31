@@ -1,6 +1,8 @@
-# Instagram: CFMOTO 450MT in Nepal, 2026
+# Instagram: CFMOTO 450MT in Nepal, 2027
 
 ## Copy this caption
+
+Hello bikers! Ready for two cylinders? 🏍️🔥
 
 CFMOTO 450MT in Nepal: is it worth about Rs 12,69,900? 🇳🇵
 
@@ -19,6 +21,6 @@ CFMOTO 450MT in Nepal: is it worth about Rs 12,69,900? 🇳🇵
 ▶️ Full video with service, warranty and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Price from Nepali news reports, checked 30 December 2026. The official website shows no price, so please confirm with the showroom. Not sponsored.
+Price from Nepali news reports, January 2027. The official website shows no price, so please confirm with the showroom.
 
-#cfmoto450mt #cfmoto #nepal #bikersofinstagram #reels
+#cfmoto450mt #cfmoto #cfmotonepal #bikersofnepal #bikersofinstagram

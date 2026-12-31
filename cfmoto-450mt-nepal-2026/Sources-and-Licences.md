@@ -1,13 +1,13 @@
 # Sources and licences
 
 ## Pictures, music and voice
-- CFMOTO 450MT (both colours), KTM 390 Adventure, Himalayan 450, V-Strom 250 SX, Xpulse 210, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. CFMOTO's own pictures were used only to check shape and colours.
+- CFMOTO 450MT (both colours), KTM 390 Adventure, Himalayan 450, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. CFMOTO's own pictures were used only to check shape and colours.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
-- CFMOTO, KTM, Royal Enfield, Himalayan, Suzuki, V-Strom, Hero and Xpulse are names of their owners. This video is not sponsored.
+- CFMOTO, KTM, Royal Enfield, and Himalayan are names of their owners. This video is not sponsored.
 
-## Facts (checked on 30 December 2026)
+## Facts (checked on 31 December 2026)
 | Fact | Source |
 |---|---|
 | Rs 12,69,900 | en.meroauto.com (14 August 2026), throttlenepal.com |
@@ -25,8 +25,8 @@
 | Showrooms | CFMOTO Nepal website, and news of the new Pokhara outlet (September 2026) |
 | KTM 390 Adventure: Rs 11,39,900, 46 PS, 14.5 L, 830 mm | KTM Nepal and KTM India |
 | Himalayan 450 from Rs 10,13,000, 40 PS, 196 kg, 17 L | Royal Enfield |
-| V-Strom 250 SX: Rs 6,25,900 | Suzuki Nepal |
-| Xpulse 210: Rs 6,14,900 | Hero Nepal |
+| New Year offer until 31 January 2027, only for the 250 Dual | https://www.nepaldrives.com/cfmoto-250-dual-gets-new-year-2027-offer-with-discounts-exchange-bonus-and-emi-options |
+| 2027 model in America, in Nebula Black | US and Canadian dealer listings, motorcycle.com (search results only, pages could not be opened) |
 
 ## Not confirmed, and said so in the video
 - The exact price today (the official Nepal website shows none)
@@ -35,3 +35,5 @@
 
 ## Not confirmed, so not claimed
 - 0 to 100 time, service cost in Nepal
+
+Cost in Nepal (opened on 31 December 2026): tax and insurance https://kokil.com.np/blog/bike-kar-in-nepal-2083-complete-guide-2026 and https://careerkyt.com/vehicle-tax-calculator/ . Loan rule (40% down payment) https://wheelsofnepal.com/en/blog/bike-scooter-loan-nepal . Monthly payment: our calculation, reducing balance, 10%, 36 months.

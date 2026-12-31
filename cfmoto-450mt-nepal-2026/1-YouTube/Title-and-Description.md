@@ -1,22 +1,25 @@
 # YouTube title
 
-CFMOTO 450MT Nepal Review 2026: Price, Variants, Mileage, Service and Weak Points
+CFMOTO 450MT Nepal Review 2027: Price, Variants, Mileage, Service and Weak Points
 
 # Description
 
-The CFMOTO 450MT costs about Rs 12,69,900 in Nepal, by most new reports. Is it worth it? In this review we look at the price, the colours and variants, the two-cylinder engine, features, mileage, servicing, warranty, spare parts, owner feedback and five weak points. The rivals come at the end.
+Hello bikers! The CFMOTO 450MT costs about Rs 12,69,900 in Nepal, by most new reports. Is it worth it? In this review we look at the price, the colours and variants, the two-cylinder engine, features, mileage, servicing, warranty, spare parts, owner feedback and five weak points. The rivals come at the end.
 
-NEPAL PRICES (checked on 30 December 2026)
+NEPAL PRICES FOR JANUARY 2027 (last checked on 31 December 2026)
 CFMOTO 450MT: Rs 12,69,900 in most new reports. One report from September says Rs 12,99,900. The official Nepal website shows no price.
 KTM 390 Adventure: Rs 11,39,900
 Royal Enfield Himalayan 450: from Rs 10,13,000
-Suzuki V-Strom 250 SX: Rs 6,25,900
-Hero Xpulse 210: Rs 6,14,900
 Registration and insurance can be extra. Prices can change, so please check with the showroom before you pay.
 
 VERSIONS
-Nepal: one version. 2026 colours: Zephyr Blue and Nebula Black. The first bikes also came in Tundra Grey.
+Nepal: one version. Colours: Zephyr Blue and Nebula Black. The first bikes also came in Tundra Grey.
 Other countries: called Ibex 450 in the USA. China also has a version with three luggage boxes.
+
+REAL COST IN NEPAL (please confirm before you pay)
+Yearly tax in Bagmati, 2083/84: Rs 25,000 (other provinces are a little different)
+Third-party insurance: about Rs 2,200 a year (new rates may come)
+Loan example: pay 40% first (about Rs 5,08,000), then about Rs 25,000 a month for 3 years at 10% interest. This is our calculation.
 
 MAIN SPECS (Nepal brochure)
 Engine: 449.5 cc, two cylinders, twin cam, liquid cooled
@@ -39,42 +42,44 @@ Valve check: 40,000 km
 
 CHAPTERS
 0:00 Is it worth it?
-0:21 Price in Nepal
-0:40 Colours
-0:52 Variants
-1:09 Two-cylinder engine
-1:26 Gears
-1:37 ABS and traction control
-1:50 Suspension
-2:07 Ground clearance and wheels
-2:26 Brakes
-2:47 Display
-3:07 Mileage and range
-3:25 Servicing
-3:45 Warranty
-3:57 Repair notice
-4:21 Showrooms and spare parts
-4:36 Owner feedback
-4:55 Five weak points
-5:22 Rivals
-6:25 Where it wins
-6:35 Which one to buy
-6:51 Your pick
+0:30 Price in Nepal
+0:59 Tax, insurance and EMI
+1:34 Colours
+2:01 Two-cylinder engine
+2:18 Gears
+2:29 ABS and traction control
+2:41 Suspension
+2:59 Ground clearance and wheels
+3:17 Brakes
+3:39 Display
+3:59 Mileage and range
+4:17 Servicing
+4:37 Warranty
+4:49 Repair notice
+5:13 Showrooms and spare parts
+5:28 Owner feedback
+5:46 Five weak points
+6:13 Should you wait for a 2027 model?
+6:27 Rivals
+7:05 Where it wins
+7:16 Which one to buy
+7:28 Your pick
 
 GOOD TO KNOW
 - Mileage (24 km/l from one owner, 18 km/l in a hard trail test) is from other countries. The range is our calculation.
 - Owner feedback is from other countries.
 - The repair notice came from CFMOTO Mexico in July 2025, for bikes built before 24 June 2024. We could not confirm it for Nepal. Please ask for the build date.
 - We could not confirm the Nepal warranty, service cost, or the waiting time for spare parts. Please ask your showroom.
-- This video is not sponsored.
+- New Year offer: CFMOTO Nepal has one until 31 January 2027, but only for the 250 Dual, not for the 450MT.
+- 2027 model: it is on sale in America in Nebula Black. Nepal already has that colour.
 
 Which one is yours? And which bike should we review next? Comment the bike name.
 
-#CFMOTO450MT #CFMOTONepal #BikeReviewNepal #MotoUpdates #AdventureBike #450MT #BikePriceNepal #NepalBikes #MotorcycleReview #BikeLife #KTM390Adventure #Himalayan450
+#CFMOTO450MT #CFMOTONepal #MotoUpdates #450MT #CFMOTO #BikeReviewNepal #AdventureBike #BikePriceNepal #BikersOfNepal #NepaliBikers #KTM390Adventure #Himalayan450
 
 # Tags
 
-cfmoto 450mt nepal, cfmoto 450mt price in nepal, cfmoto 450mt review, 450mt, cfmoto nepal, cfmoto 450mt 2026, cfmoto 450mt mileage, cfmoto 450mt vs ktm 390 adventure, cfmoto 450mt vs himalayan 450, best adventure bike in nepal, bike price in nepal 2026, moto updates
+cfmoto 450mt nepal, cfmoto 450mt price in nepal, cfmoto 450mt review, 450mt, cfmoto nepal, cfmoto 450mt 2027, cfmoto 450mt mileage, cfmoto 450mt vs ktm 390 adventure, cfmoto 450mt vs himalayan 450, best adventure bike in nepal, bike price in nepal 2027, moto updates
 
 # Pinned comment
 
