@@ -1,18 +1,16 @@
 # Sources and licences
 
 ## Pictures, music and voice
-- KTM 390 Adventure (both colours), Himalayan 450, V-Strom 250 SX, Xpulse 210, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. KTM's own pictures were used only to check shape and colours.
-- KTM 250 clip: from our own KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution (https://creativecommons.org/licenses/by/3.0/), edited and animated.
+- KTM 390 Adventure (both colours), Himalayan 450, CFMOTO 450MT, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. KTM's own pictures were used only to check shape and colours.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
-- KTM, Royal Enfield, Himalayan, Suzuki, V-Strom, Hero and Xpulse are names of their owners. This video is not sponsored.
+- KTM, Royal Enfield, Himalayan, and CFMOTO are names of their owners. This video is not sponsored.
 
-## Facts (checked on 30 December 2026)
+## Facts (checked on 31 December 2026)
 | Fact | Source |
 |---|---|
 | Rs 11,39,900, 398.63 cc, 46 PS, 39 Nm, 182 kg, 14.5 L, 320 and 240 mm discs, quickshifter, traction control, cornering ABS, cruise control, USB, two colours | KTM Nepal: https://ktmnepal.com/adventure |
-| KTM 390 Enduro R: Rs 10,84,900, 165 kg, 9 L. KTM 250 Adventure: Rs 8,09,900, 31 PS | KTM Nepal |
 | Showrooms from Dhangadhi to Birtamode | KTM Nepal dealer list |
 | S version: 830 mm seat, 237 mm clearance, 200/205 mm travel, 21/17 inch, tubeless spokes | KTM India specs and Indian magazine tests |
 | Older price Rs 10,74,900 | techlekh.com, autoxnepal.com |
@@ -25,8 +23,8 @@
 | Owner feedback | bikewale.com, bulletstrings.com (India) |
 | About 390 km range | Calculated: 14.5 L x 26.94 km/l = 391 km on paper |
 | Himalayan 450 from Rs 10,13,000 | Royal Enfield Nepal |
-| V-Strom 250 SX: Rs 6,25,900 | Suzuki Nepal |
-| Xpulse 210: Rs 6,14,900 | Hero Nepal |
+| CFMOTO 450MT: about Rs 12,70,000 (Rs 12,69,900), 44 hp, two cylinders, 17.5 L | Price: https://throttlenepal.com/bikes/cf-moto/450-mt/ . Specs: CFMOTO Nepal brochure |
+| 2027 390 Adventure X abroad: colour screen and black colour | KTM Japan, 15 December 2026: https://press.ktm.com |
 
 ## Not confirmed, and said so in the video
 - If the recalls apply to bikes in Nepal
@@ -36,3 +34,5 @@
 - KTM Nepal's page does not print the letter S. Its numbers match the S, so the video shows the S. Some websites and KTM Nepal's own video show the R.
 - Service cost and free services in Nepal
 - If the bike is assembled in Nepal or imported
+
+Cost in Nepal (opened on 31 December 2026): tax and insurance https://kokil.com.np/blog/bike-kar-in-nepal-2083-complete-guide-2026 and https://careerkyt.com/vehicle-tax-calculator/ . Loan rule (40% down payment) https://wheelsofnepal.com/en/blog/bike-scooter-loan-nepal . Monthly payment: our calculation, reducing balance, 10%, 36 months.

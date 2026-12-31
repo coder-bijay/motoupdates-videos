@@ -1,6 +1,8 @@
-# Instagram: KTM 390 Adventure in Nepal, 2026
+# Instagram: KTM 390 Adventure in Nepal, 2027
 
 ## Copy this caption
+
+Hello bikers, and welcome to 2027! 🏍️🔥
 
 KTM 390 Adventure in Nepal: is it worth Rs 11,39,900? 🇳🇵
 
@@ -19,6 +21,6 @@ KTM 390 Adventure in Nepal: is it worth Rs 11,39,900? 🇳🇵
 ▶️ Full video with service, warranty and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Price from KTM Nepal, 30 December 2026. Registration and insurance are extra. Please confirm before you buy. Not sponsored.
+Price from KTM Nepal, January 2027. Registration and insurance are extra. Please confirm before you buy.
 
-#ktm390adventure #ktmnepal #nepal #bikersofinstagram #reels
+#ktm390adventure #ktmnepal #ktm #bikersofnepal #bikersofinstagram
