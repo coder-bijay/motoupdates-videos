@@ -1,12 +1,12 @@
 # YouTube title
 
-Royal Enfield Himalayan 450 Nepal Review 2026: All 6 Versions, Price, Service, Weak Points
+Royal Enfield Himalayan 450 Nepal Review 2027: All 6 Versions, Price, Service, Weak Points
 
 # Description
 
-The Royal Enfield Himalayan 450 costs more than Rs 10 lakh in Nepal. Is it worth it? In this review we look at all six versions, the engine, suspension, comfort, mileage, servicing, warranty, spare parts, owner feedback and weak points. The rivals come at the end.
+Hello bikers, and Happy New Year! The Royal Enfield Himalayan 450 costs more than Rs 10 lakh in Nepal. Is it worth it? In this review we look at all six versions, the engine, suspension, comfort, mileage, servicing, warranty, spare parts, owner feedback and weak points. The rivals come at the end.
 
-NEPAL SHOWROOM PRICES (checked on 29 December 2026)
+NEPAL SHOWROOM PRICES FOR JANUARY 2027 (last checked on 31 December 2026)
 Kaza Brown: Rs 10,13,000
 Slate Poppy Blue: Rs 10,18,000
 Slate Himalayan Salt: Rs 10,18,000
@@ -43,29 +43,29 @@ Helpline: 18105000303
 
 CHAPTERS
 0:00 Is it worth it?
-0:22 Price in Nepal
-0:34 All six versions
-0:53 Mana Black, Rally version
-1:08 Engine
-1:18 Gears and ride modes
-1:33 Suspension
-1:47 Ground clearance and wheels
-2:05 Brakes, ABS, seat and weight
-2:28 Display and Google Maps
-2:43 Other features
-2:53 Mileage and range
-3:07 Servicing
-3:28 Warranty
-3:42 Spare parts
-3:52 Owner feedback
-4:06 Five weak points
-4:28 Rivals
-5:27 Where it wins
-5:38 Which version to buy, and verdict
+0:31 Price in Nepal
+0:44 All six versions
+1:03 Mana Black, Rally version
+1:18 Engine
+1:28 Gears and ride modes
+1:43 Suspension
+1:57 Ground clearance and wheels
+2:15 Brakes, ABS, seat and weight
+2:38 Display and Google Maps
+2:53 Other features
+3:03 Mileage and range
+3:17 Servicing
+3:38 Warranty
+3:52 Spare parts
+4:02 Owner feedback
+4:16 Five weak points
+4:38 Should you wait for the Himalayan 750?
+4:53 Rivals
+5:53 Where it wins
+6:03 Which version to buy, and verdict
 
 GOOD TO KNOW
-- The Himalayan, KTM 390, V-Strom and Xpulse you see are 3D models made by us. Small details can be different from the real bike.
-- This video is not sponsored.
+- Himalayan 750: launched in India in November 2026. We found no Nepal price or launch date yet.
 - Mileage (28.6 km/l) is from a long-term magazine test in India. 480 km is our calculation, not a test.
 - Owner feedback is from India. It is not from owners in Nepal.
 - We could not confirm the waiting time for spare parts in Nepal, or the number of service centres. Please ask your showroom.
@@ -77,17 +77,14 @@ KTM Nepal: https://ktmnepal.com/adventure
 Suzuki Nepal: https://suzukimotorcycle.com.np
 Hero Nepal: https://www.heromotocorp.com/en-np
 
-Which one is yours? And which bike should we review next? Comment the bike name.
+Which Himalayan colour is yours? And which bike should we review next? Comment the bike name.
 
-#Himalayan450 #RoyalEnfieldNepal #MotoUpdates #BikeReviewNepal #Himalayan450Nepal #BikePriceNepal #AdventureBike #RoyalEnfield #KTM390Adventure #NepalBikes
+#Himalayan450 #RoyalEnfieldNepal #MotoUpdates #Himalayan450Nepal #RoyalEnfield #RoyalEnfieldHimalayan #BikeReviewNepal #BikePriceNepal #AdventureBike #KTM390Adventure #NepaliBikers #BikersOfNepal
 
 # Tags
 
-himalayan 450 nepal, himalayan 450 price in nepal, royal enfield himalayan 450 review, himalayan 450 rally edition, mana black himalayan, royal enfield nepal, himalayan 450 mileage, himalayan 450 service cost, himalayan 450 vs ktm 390 adventure, best adventure bike in nepal, bike price in nepal 2026, moto updates
+himalayan 450 nepal, himalayan 450 price in nepal, royal enfield himalayan 450 review, himalayan 450 rally edition, mana black himalayan, royal enfield nepal, himalayan 450 mileage, himalayan 450 service cost, himalayan 450 vs ktm 390 adventure, best adventure bike in nepal, bike price in nepal 2027, moto updates
 
 # Pinned comment
 
 Which Himalayan 450 colour would you pick? And which bike should we review next? Write the bike name below.
-
-CREDITS
-KTM 250 clip: from our KTM 250 Adventure video, based on a frame from "2025 KTM 250 Adventure: The Lightweight Explorer Walkaround & Features!" by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution licence (https://creativecommons.org/licenses/by/3.0/), edited and animated.

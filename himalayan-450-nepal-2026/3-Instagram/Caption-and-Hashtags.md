@@ -1,10 +1,12 @@
-# Instagram: Royal Enfield Himalayan 450 in Nepal, 2026
+# Instagram: Himalayan 450 in Nepal, 2027
 
 ## Copy this caption
 
+Hello bikers, and Happy New Year 2027! 🎆🏍️
+
 Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 
-💰 Showroom prices, checked on 29 December 2026
+💰 Showroom prices for January 2027 (checked on 31 December)
 • Kaza Brown: Rs 10,13,000
 • Slate Poppy Blue: Rs 10,18,000
 • Slate Himalayan Salt: Rs 10,18,000
@@ -22,10 +24,6 @@ Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 ▶️ Full video with service, warranty and rivals: MotoUpdatesOfficial on YouTube.
 Which bike should we review next? Comment the bike name. 👇
 
-Please confirm the price before you buy. Not sponsored.
+Please confirm the price before you buy.
 
-#himalayan450 #royalenfieldnepal #nepal #bikersofinstagram #reels
-
-## Before you post
-
-Turn ON the "AI info" label. Cover picture: Cover.jpg
+#himalayan450 #royalenfieldhimalayan #royalenfield #bikersofnepal #bikersofinstagram

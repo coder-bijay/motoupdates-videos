@@ -1,397 +1,424 @@
 1
-00:00:00,250 --> 00:00:04,272
+00:00:00,250 --> 00:00:02,891
+Hello bikers! And Happy New Year!
+
+2
+00:00:03,311 --> 00:00:08,098
+Welcome to Moto Updates. Today, we have a
+big one, made for the mountains.
+
+3
+00:00:08,718 --> 00:00:12,740
 It costs more than Rs 10 lakh. So, is it
 really worth it?
 
-2
-00:00:04,692 --> 00:00:09,295
+4
+00:00:13,160 --> 00:00:17,763
 On paper, one full tank takes you about
 480 km.
 
-3
-00:00:09,916 --> 00:00:15,796
+5
+00:00:18,382 --> 00:00:24,264
 This is the Royal Enfield Himalayan 450.
 Nepal gets six versions, and we will show
 
-4
-00:00:15,796 --> 00:00:16,943
+6
+00:00:24,264 --> 00:00:25,411
 you all of them.
 
-5
-00:00:17,364 --> 00:00:21,637
+7
+00:00:25,832 --> 00:00:30,103
 It also has five weak points, so stay till
 the end before you pay.
 
-6
-00:00:22,257 --> 00:00:28,503
-First, the price. In Nepal, the showroom
-price starts at Rs 10,13,000.
+8
+00:00:30,724 --> 00:00:38,338
+First, the price. In January 2027, the
+showroom price starts at Rs 10,13,000.
 
-7
-00:00:28,922 --> 00:00:34,012
+9
+00:00:38,759 --> 00:00:43,847
 The bike is assembled in Nepal. But
 registration and insurance are extra.
 
-8
-00:00:34,631 --> 00:00:40,421
+10
+00:00:44,468 --> 00:00:50,256
 Now, the six versions. Kaza Brown is the
 cheapest, at Rs 10,13,000.
 
-9
-00:00:40,841 --> 00:00:46,161
+11
+00:00:50,676 --> 00:00:55,996
 Slate Poppy Blue, and Slate Himalayan
 Salt, cost Rs 10,18,000 each.
 
-10
-00:00:46,581 --> 00:00:49,496
+12
+00:00:56,417 --> 00:00:59,332
 Kamet White is Rs 10,46,000.
 
-11
-00:00:49,917 --> 00:00:53,088
+13
+00:00:59,753 --> 00:01:02,923
 And Hanle Black is Rs 10,59,000.
 
-12
-00:00:53,707 --> 00:00:59,024
+14
+00:01:03,543 --> 00:01:08,861
 The top one is Mana Black, at Rs
 10,80,000. This is the Rally version.
 
-13
-00:00:59,445 --> 00:01:04,342
+15
+00:01:09,281 --> 00:01:14,178
 You get tubeless spoke wheels, hand
 guards, a one-piece seat, and rally style
 
-14
-00:01:04,342 --> 00:01:04,978
+16
+00:01:14,178 --> 00:01:14,814
 mudguards.
 
-15
-00:01:05,399 --> 00:01:07,662
+17
+00:01:15,234 --> 00:01:17,498
 But the engine is the same in all six.
 
-16
-00:01:08,281 --> 00:01:14,212
+18
+00:01:18,117 --> 00:01:24,234
 Inside is a 452 cc engine, with twin cams,
 and liquid cooling.
 
-17
-00:01:14,632 --> 00:01:17,740
+19
+00:01:24,655 --> 00:01:27,763
 It makes 40 PS, and 40 newton metres.
 
-18
-00:01:18,361 --> 00:01:20,760
+20
+00:01:28,382 --> 00:01:30,781
 There are six gears, and the clutch is
 light.
 
-19
-00:01:21,180 --> 00:01:26,004
+21
+00:01:31,201 --> 00:01:36,025
 Below 3,000 rpm, it feels weak. After
 that, it pulls hard.
 
-20
-00:01:26,424 --> 00:01:32,134
+22
+00:01:36,445 --> 00:01:42,156
 You can ride in Performance or Eco. And in
 both, you can switch the rear ABS off.
 
-21
-00:01:32,754 --> 00:01:35,490
+23
+00:01:42,775 --> 00:01:45,513
 Now, the best part. The suspension.
 
-22
-00:01:35,911 --> 00:01:41,231
+24
+00:01:45,933 --> 00:01:51,254
 It has a Showa front fork, and 200 mm of
 wheel travel, front and rear.
 
-23
-00:01:41,652 --> 00:01:46,250
+25
+00:01:51,674 --> 00:01:56,272
 Testers say it stays calm over potholes,
 stones, and broken roads.
 
-24
-00:01:46,870 --> 00:01:53,933
+26
+00:01:56,893 --> 00:02:03,956
 Ground clearance is 224 mm. So big stones
 and bad tracks are less of a worry.
 
-25
-00:01:54,552 --> 00:01:58,034
+27
+00:02:04,575 --> 00:02:08,056
 The front wheel is 21 inch, and the rear
 is 17.
 
-26
-00:01:58,454 --> 00:02:03,614
+28
+00:02:08,477 --> 00:02:13,636
 These are strong spoke wheels. But the
 standard tyres use tubes, so a puncture
 
-27
-00:02:03,614 --> 00:02:04,936
+29
+00:02:13,636 --> 00:02:14,959
 takes longer to fix.
 
-28
-00:02:05,557 --> 00:02:09,795
+30
+00:02:15,579 --> 00:02:19,818
 You get a big front disc, a rear disc, and
 dual channel ABS.
 
-29
-00:02:10,216 --> 00:02:13,498
+31
+00:02:20,237 --> 00:02:23,520
 On loose tracks, you can turn the rear ABS
 off.
 
-30
-00:02:14,118 --> 00:02:21,038
+32
+00:02:24,140 --> 00:02:31,060
 The seat is 825 mm high. You can raise it
 by 20, or buy a lower seat.
 
-31
-00:02:21,457 --> 00:02:27,370
+33
+00:02:31,479 --> 00:02:37,391
 But the bike is heavy, at 196 kilos. So
 try it in the showroom first.
 
-32
-00:02:27,990 --> 00:02:31,770
+34
+00:02:38,012 --> 00:02:41,792
 The display is a round colour screen, with
 full Google Maps.
 
-33
-00:02:32,189 --> 00:02:36,140
+35
+00:02:42,211 --> 00:02:46,163
 You control music, calls, and messages
 with a small joystick.
 
-34
-00:02:36,561 --> 00:02:41,986
+36
+00:02:46,582 --> 00:02:52,008
 In one test, the map worked only with the
 phone unlocked. So test it with your own
 
-35
-00:02:41,986 --> 00:02:42,383
+37
+00:02:52,008 --> 00:02:52,405
 phone.
 
-36
-00:02:43,002 --> 00:02:48,434
+38
+00:02:53,025 --> 00:02:58,456
 You also get an LED headlamp, a
 windscreen, a luggage rack, and a USB-C
 
-37
-00:02:48,434 --> 00:02:48,817
+39
+00:02:58,456 --> 00:02:58,838
 port.
 
-38
-00:02:49,236 --> 00:02:52,403
+40
+00:02:59,258 --> 00:03:02,425
 But there is no quickshifter, and no
 traction control.
 
-39
-00:02:53,024 --> 00:02:57,536
+41
+00:03:03,045 --> 00:03:07,557
 In a long-term test, it gave 28.6
 kilometres per litre.
 
-40
-00:02:57,955 --> 00:03:04,607
+42
+00:03:07,978 --> 00:03:14,628
 With the 17 litre tank, that is about 480
 km on paper. Enough for Kathmandu to
 
-41
-00:03:04,607 --> 00:03:06,141
+43
+00:03:14,628 --> 00:03:16,163
 Pokhara, and back.
 
-42
-00:03:06,762 --> 00:03:14,540
+44
+00:03:16,782 --> 00:03:24,561
 Now, servicing. The first service is at
 500 km. After that, it is every 5,000 km,
 
-43
-00:03:14,540 --> 00:03:15,884
+45
+00:03:24,561 --> 00:03:25,906
 or six months.
 
-44
-00:03:16,305 --> 00:03:22,306
+46
+00:03:26,325 --> 00:03:32,327
 Engine oil is changed at the first
 service, and then every 10,000 km, or one
 
-45
-00:03:22,306 --> 00:03:22,700
+47
+00:03:32,327 --> 00:03:32,722
 year.
 
-46
-00:03:23,121 --> 00:03:27,224
+48
+00:03:33,141 --> 00:03:37,246
 At home, clean and oil the chain every 500
 km.
 
-47
-00:03:27,844 --> 00:03:32,932
+49
+00:03:37,866 --> 00:03:42,954
 The warranty is three years, or 30,000 km,
 whichever comes first.
 
-48
-00:03:33,353 --> 00:03:37,490
+50
+00:03:43,373 --> 00:03:47,510
 But service it on time, at an authorised
 centre, or you can lose it.
 
-49
-00:03:37,909 --> 00:03:41,304
+51
+00:03:47,931 --> 00:03:51,324
 There is also roadside help, 24 hours a
 day.
 
-50
-00:03:41,924 --> 00:03:46,581
+52
+00:03:51,944 --> 00:03:56,603
 What about spare parts? We could not
 confirm the waiting time in Nepal.
 
-51
-00:03:47,002 --> 00:03:52,044
+53
+00:03:57,022 --> 00:04:02,064
 So before you pay, ask your showroom about
 brake pads, mirrors, and body panels.
 
-52
-00:03:52,664 --> 00:03:57,140
+54
+00:04:02,685 --> 00:04:07,161
 So, what do owners say? These are from
 India, where many people ride it.
 
-53
-00:03:57,561 --> 00:04:00,888
+55
+00:04:07,580 --> 00:04:10,908
 They love the comfort, the suspension, and
 the long rides.
 
-54
-00:04:01,307 --> 00:04:05,328
+56
+00:04:11,329 --> 00:04:15,348
 But some complain about the weight, the
 headlamp at night, and the switches.
 
-55
-00:04:05,948 --> 00:04:07,604
+57
+00:04:15,968 --> 00:04:17,625
 Now, the five weak points.
 
-56
-00:04:08,024 --> 00:04:11,775
+58
+00:04:18,045 --> 00:04:21,795
 One. It is heavy, and hard to pick up if
 it falls.
 
-57
-00:04:12,194 --> 00:04:16,430
+59
+00:04:22,216 --> 00:04:26,451
 Two. It feels weak at low speed, so you
 use the clutch more.
 
-58
-00:04:16,850 --> 00:04:20,120
+60
+00:04:26,872 --> 00:04:30,141
 Three. The engine gets hot in slow
 traffic.
 
-59
-00:04:20,540 --> 00:04:23,966
+61
+00:04:30,560 --> 00:04:33,985
 Four. You feel some vibration at higher
 speeds.
 
-60
-00:04:24,386 --> 00:04:27,391
+62
+00:04:34,406 --> 00:04:37,411
 And five. The standard tyres need tubes.
 
-61
-00:04:28,012 --> 00:04:31,528
+63
+00:04:38,031 --> 00:04:43,343
+Now, should you wait for the bigger one?
+In November, Royal Enfield launched the
+
+64
+00:04:43,343 --> 00:04:44,870
+Himalayan 750 in India.
+
+65
+00:04:45,290 --> 00:04:51,125
+But we found no Nepal price, and no Nepal
+launch date yet. So for now, the 450 is
+
+66
+00:04:51,125 --> 00:04:52,925
+the one you can buy here.
+
+67
+00:04:53,545 --> 00:04:57,062
 Now you know the bike. So let us meet its
 rivals.
 
-62
-00:04:32,148 --> 00:04:40,348
+68
+00:04:57,682 --> 00:05:05,882
 The closest one is the KTM 390 Adventure.
 It costs Rs 11,39,900.
 
-63
-00:04:40,767 --> 00:04:44,985
+69
+00:05:06,302 --> 00:05:10,521
 It is faster and lighter, and it has a
 quickshifter, and traction control.
 
-64
-00:04:45,406 --> 00:04:48,723
+70
+00:05:10,940 --> 00:05:14,259
 But the Himalayan has the bigger tank, and
 it costs less.
 
-65
-00:04:49,343 --> 00:04:54,985
+71
+00:05:14,879 --> 00:05:20,519
 The KTM 250 Adventure costs Rs 8,09,900.
 
-66
-00:04:55,404 --> 00:05:00,906
+72
+00:05:20,939 --> 00:05:26,440
 It has less power, with 31 PS. But it is
 lighter, and has tubeless tyres.
 
-67
-00:05:01,526 --> 00:05:07,923
+73
+00:05:27,060 --> 00:05:33,458
 The Suzuki V-Strom 250 SX costs Rs
 6,25,900.
 
-68
-00:05:08,343 --> 00:05:13,432
+74
+00:05:33,877 --> 00:05:38,967
 It is a great highway tourer, with better
 mileage. But it is not made for rough
 
-69
-00:05:13,432 --> 00:05:13,884
+75
+00:05:38,967 --> 00:05:39,418
 trails.
 
-70
-00:05:14,504 --> 00:05:19,528
+76
+00:05:40,038 --> 00:05:45,064
 And the Hero Xpulse 210 costs Rs 6,14,900.
 
-71
-00:05:19,949 --> 00:05:25,309
+77
+00:05:45,483 --> 00:05:50,843
 It is light, and great on broken roads.
 And it saves you nearly Rs 4 lakh. But it
 
-72
-00:05:25,309 --> 00:05:26,699
+78
+00:05:50,843 --> 00:05:52,233
 has a smaller engine.
 
-73
-00:05:27,319 --> 00:05:29,071
+79
+00:05:52,853 --> 00:05:54,605
 So where does the Himalayan win?
 
-74
-00:05:29,490 --> 00:05:33,411
+80
+00:05:55,024 --> 00:05:58,946
 On long tours, on bad mountain roads, and
 with heavy luggage.
 
-75
-00:05:33,831 --> 00:05:37,507
+81
+00:05:59,365 --> 00:06:03,041
 But if you ride only in the city, it is
 more bike than you need.
 
-76
-00:05:38,127 --> 00:05:42,166
+82
+00:06:03,661 --> 00:06:07,701
 Which version should you buy? For the best
 value, take Kaza Brown.
 
-77
-00:05:42,586 --> 00:05:47,096
+83
+00:06:08,120 --> 00:06:12,632
 For real off-road riding, take the Rally
 version, with tubeless wheels.
 
-78
-00:05:47,716 --> 00:05:51,250
+84
+00:06:13,252 --> 00:06:16,785
 So, long tours and bad roads? Take the
 Himalayan.
 
-79
-00:05:51,670 --> 00:05:56,084
+85
+00:06:17,204 --> 00:06:21,619
 Speed and electronics? Take the KTM 390.
 
-80
-00:05:56,504 --> 00:05:59,331
+86
+00:06:22,038 --> 00:06:24,865
 Mostly highways? Take the V-Strom.
 
-81
-00:05:59,750 --> 00:06:02,862
+87
+00:06:25,285 --> 00:06:28,396
 Trails on a smaller budget? Take the
 Xpulse.
 
-82
-00:06:03,482 --> 00:06:06,553
+88
+00:06:29,016 --> 00:06:32,088
 So, which one is yours? Comment your pick.
 
-83
-00:06:06,973 --> 00:06:10,362
+89
+00:06:32,507 --> 00:06:35,896
 And which bike should we review next?
 Comment the bike name.
 
-84
-00:06:10,781 --> 00:06:14,783
+90
+00:06:36,317 --> 00:06:40,319
 Like this video, and subscribe to Moto
 Updates, for the next one.
 

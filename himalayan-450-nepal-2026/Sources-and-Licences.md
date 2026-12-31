@@ -2,14 +2,14 @@
 
 ## Pictures, music and voice
 - Himalayan 450 (all six versions), V-Strom 250 SX, Xpulse 210, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. Royal Enfield's own pictures were used only to check shape and colours.
-- KTM 250 clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit must stay in the description.
-- KTM 390 Adventure: our own 3D model, made in Blender. KTM Nepal's pictures were used only to check shape and colours.
+- KTM 250 clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit goes in a comment under the YouTube video.
+- KTM 390 Adventure: our own 3D model, made in Blender.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
 - Royal Enfield, Himalayan, KTM, Suzuki, V-Strom, Hero and Xpulse are names of their owners. This video is not sponsored.
 
-## Facts (checked on 29 December 2026)
+## Facts (checked on 31 December 2026)
 | Fact | Source |
 |---|---|
 | Six versions and their showroom prices | Royal Enfield Nepal: https://www.royalenfield.com/np/en/motorcycles/new-himalayan/ |
@@ -29,6 +29,7 @@
 | KTM 250 Adventure: Rs 8,09,900, 31 PS, tubeless | KTM Nepal |
 | V-Strom 250 SX: Rs 6,25,900 | Suzuki Nepal: https://suzukimotorcycle.com.np/product/v-strom-sx-250/ |
 | Xpulse 210: Rs 6,14,900 | Hero Nepal: https://www.heromotocorp.com/en-np |
+| Himalayan 750: launched in India in November 2026, 743 cc twin; no Nepal price or launch date found | https://www.autocarindia.com/bike-news/royal-enfield-himalayan-750-launched-from-rs-489-lakh-441443 and https://www.nepaldrives.com/royal-enfield-himalayan-750-unveiled-gets-twin-cylinder-engine-cruise-control-and-tubeless-spoke-wheels |
 | About 480 km range | Calculated: 17 L x 28.6 km/l = 486 km on paper |
 
 ## Not confirmed, so not claimed in the video
