@@ -15,11 +15,14 @@ Hanle Black: Rs 10,59,000
 Mana Black (Rally version): Rs 10,80,000
 Registration and insurance are extra. Prices can change, so please check with the showroom before you pay.
 
-RIVALS (Nepal showroom prices, checked on the same day)
-KTM 390 Adventure: Rs 11,39,900
-KTM 250 Adventure: Rs 8,09,900
-Suzuki V-Strom 250 SX: Rs 6,25,900
-Hero Xpulse 210: Rs 6,14,900
+RIVALS (Nepal prices, checked on the same day)
+KTM 390 Adventure: Rs 11,39,900 (KTM Nepal)
+CFMOTO 450MT: about Rs 12,70,000 (from news reports, the official site shows no price, so please ask the showroom)
+
+REAL COST IN NEPAL (please confirm before you pay)
+Yearly tax in Bagmati, 2083/84: Rs 25,000 (other provinces are a little different)
+Third-party insurance: about Rs 2,200 a year (new rates may come)
+Loan example for the cheapest version: pay 40% first (about Rs 4,05,000), then about Rs 20,000 a month for 3 years at 10% interest. This is our calculation.
 
 MAIN SPECS
 Engine: 452 cc, single cylinder, twin cam, liquid cooled
@@ -44,25 +47,26 @@ Helpline: 18105000303
 CHAPTERS
 0:00 Is it worth it?
 0:31 Price in Nepal
-0:44 All six versions
-1:03 Mana Black, Rally version
-1:18 Engine
-1:28 Gears and ride modes
-1:43 Suspension
-1:57 Ground clearance and wheels
-2:15 Brakes, ABS, seat and weight
-2:38 Display and Google Maps
-2:53 Other features
-3:03 Mileage and range
-3:17 Servicing
-3:38 Warranty
-3:52 Spare parts
-4:02 Owner feedback
-4:16 Five weak points
-4:38 Should you wait for the Himalayan 750?
-4:53 Rivals
-5:53 Where it wins
-6:03 Which version to buy, and verdict
+0:44 Tax, insurance and EMI
+1:20 All six versions
+1:39 Mana Black, Rally version
+1:53 Engine
+2:04 Gears and ride modes
+2:18 Suspension
+2:32 Ground clearance and wheels
+2:51 Brakes, ABS, seat and weight
+3:13 Display and Google Maps
+3:28 Other features
+3:38 Mileage and range
+3:52 Servicing
+4:13 Warranty
+4:27 Spare parts
+4:38 Owner feedback
+4:51 Five weak points
+5:13 Should you wait for the Himalayan 750?
+5:29 Rivals
+6:09 Where it wins
+6:20 Which version to buy, and verdict
 
 GOOD TO KNOW
 - Himalayan 750: launched in India in November 2026. We found no Nepal price or launch date yet.
@@ -74,17 +78,15 @@ OFFICIAL PAGES
 Himalayan 450 Nepal: https://www.royalenfield.com/np/en/motorcycles/new-himalayan/
 Royal Enfield Nepal service and warranty: https://www.royalenfield.com/np/en/after-sales/
 KTM Nepal: https://ktmnepal.com/adventure
-Suzuki Nepal: https://suzukimotorcycle.com.np
-Hero Nepal: https://www.heromotocorp.com/en-np
 
-Which Himalayan colour is yours? And which bike should we review next? Comment the bike name.
+Himalayan 450, KTM 390 or CFMOTO 450MT, which one is yours? And which bike should we review next? Comment the bike name.
 
-#Himalayan450 #RoyalEnfieldNepal #MotoUpdates #Himalayan450Nepal #RoyalEnfield #RoyalEnfieldHimalayan #BikeReviewNepal #BikePriceNepal #AdventureBike #KTM390Adventure #NepaliBikers #BikersOfNepal
+#Himalayan450 #RoyalEnfieldNepal #MotoUpdates #Himalayan450Nepal #RoyalEnfield #RoyalEnfieldHimalayan #BikeReviewNepal #BikePriceNepal #AdventureBike #KTM390Adventure #CFMOTO450MT #BikersOfNepal
 
 # Tags
 
-himalayan 450 nepal, himalayan 450 price in nepal, royal enfield himalayan 450 review, himalayan 450 rally edition, mana black himalayan, royal enfield nepal, himalayan 450 mileage, himalayan 450 service cost, himalayan 450 vs ktm 390 adventure, best adventure bike in nepal, bike price in nepal 2027, moto updates
+himalayan 450 nepal, himalayan 450 price in nepal, royal enfield himalayan 450 review, himalayan 450 rally edition, mana black himalayan, royal enfield nepal, himalayan 450 mileage, himalayan 450 service cost, himalayan 450 vs ktm 390 adventure, himalayan 450 vs cfmoto 450mt, best adventure bike in nepal, bike price in nepal 2027, moto updates
 
 # Pinned comment
 
-Which Himalayan 450 colour would you pick? And which bike should we review next? Write the bike name below.
+Himalayan 450, KTM 390 or CFMOTO 450MT, which one would you buy? And which bike should we review next? Write the bike name below.

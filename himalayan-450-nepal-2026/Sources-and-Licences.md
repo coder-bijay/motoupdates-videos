@@ -1,13 +1,12 @@
 # Sources and licences
 
 ## Pictures, music and voice
-- Himalayan 450 (all six versions), V-Strom 250 SX, Xpulse 210, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. Royal Enfield's own pictures were used only to check shape and colours.
-- KTM 250 clip: from our own KTM 250 Adventure video, based on a frame by Dathan Days (https://www.youtube.com/watch?v=2tvzA9gQvWE), Creative Commons Attribution. The credit goes in a comment under the YouTube video.
+- Himalayan 450 (all six versions), CFMOTO 450MT, engine, studio and mountains: 3D models made for our videos in Blender. No photos are in the video. Royal Enfield's own pictures were used only to check shape and colours.
 - KTM 390 Adventure: our own 3D model, made in Blender.
 - Music and sound effects: generated for this video by code. No samples.
 - Voice: Kokoro text-to-speech (Apache 2.0), voice am_michael.
 - Font: Inter (SIL Open Font Licence).
-- Royal Enfield, Himalayan, KTM, Suzuki, V-Strom, Hero and Xpulse are names of their owners. This video is not sponsored.
+- Royal Enfield, Himalayan, KTM and CFMOTO are names of their owners. This video is not sponsored.
 
 ## Facts (checked on 31 December 2026)
 | Fact | Source |
@@ -26,9 +25,8 @@
 | Map needed an unlocked phone; suspension better than the KTM 390 on rough ground | autocarindia.com comparison (India) |
 | Owner feedback | bikewale.com owner reviews (India) |
 | KTM 390 Adventure: Rs 11,39,900, 46 PS, 182 kg, 14.5 L, quickshifter, traction control | KTM Nepal: https://ktmnepal.com/adventure |
-| KTM 250 Adventure: Rs 8,09,900, 31 PS, tubeless | KTM Nepal |
-| V-Strom 250 SX: Rs 6,25,900 | Suzuki Nepal: https://suzukimotorcycle.com.np/product/v-strom-sx-250/ |
-| Xpulse 210: Rs 6,14,900 | Hero Nepal: https://www.heromotocorp.com/en-np |
+| CFMOTO 450MT: about Rs 12,70,000 (Rs 12,69,900) | Reports: https://throttlenepal.com/bikes/cf-moto/450-mt/ . Nepal Drives lists Rs 12.59 to 12.69 lakh. The official site shows no price. |
+| CFMOTO 450MT: two cylinders, 44 hp, 185 kg with fuel, 17.5 L, traction control | CFMOTO Nepal brochure and CFMOTO global site |
 | Himalayan 750: launched in India in November 2026, 743 cc twin; no Nepal price or launch date found | https://www.autocarindia.com/bike-news/royal-enfield-himalayan-750-launched-from-rs-489-lakh-441443 and https://www.nepaldrives.com/royal-enfield-himalayan-750-unveiled-gets-twin-cylinder-engine-cruise-control-and-tubeless-spoke-wheels |
 | About 480 km range | Calculated: 17 L x 28.6 km/l = 486 km on paper |
 
@@ -40,3 +38,5 @@
 - Seat height of the Rally version in Nepal
 
 One website (nepaldrives.com) says the bike has traction control. The official page and spec sheet do not list it, so we say it does not have it.
+
+Cost in Nepal (opened on 31 December 2026): tax and insurance https://kokil.com.np/blog/bike-kar-in-nepal-2083-complete-guide-2026 and https://careerkyt.com/vehicle-tax-calculator/ . Loan rule (40% down payment) https://wheelsofnepal.com/en/blog/bike-scooter-loan-nepal . Monthly payment: our calculation, reducing balance, 10%, 36 months.
