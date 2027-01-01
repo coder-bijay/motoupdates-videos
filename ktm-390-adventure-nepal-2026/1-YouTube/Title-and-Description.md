@@ -6,7 +6,7 @@ KTM 390 Adventure Nepal Review 2027: Price, Features, Mileage, Service and Weak 
 
 Hello bikers, and welcome to 2027! The KTM 390 Adventure costs Rs 11,39,900 in Nepal. Is it worth it? In this review we look at the price, the engine, features, mileage, servicing, warranty, spare parts, owner feedback and five weak points. The rivals come at the end.
 
-NEPAL PRICES FOR JANUARY 2027 (last checked on 31 December 2026)
+NEPAL PRICES FOR JANUARY 2027 (last checked on 1 January 2027)
 KTM 390 Adventure: Rs 11,39,900
 Royal Enfield Himalayan 450: from Rs 10,13,000
 CFMOTO 450MT: about Rs 12,70,000 (from news reports, the official site shows no price)
