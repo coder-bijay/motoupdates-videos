@@ -6,7 +6,7 @@ Royal Enfield Himalayan 450 Nepal Review 2027: All 6 Versions, Price, Service, W
 
 Hello bikers, and Happy New Year! The Royal Enfield Himalayan 450 costs more than Rs 10 lakh in Nepal. Is it worth it? In this review we look at all six versions, the engine, suspension, comfort, mileage, servicing, warranty, spare parts, owner feedback and weak points. The rivals come at the end.
 
-NEPAL SHOWROOM PRICES FOR JANUARY 2027 (last checked on 31 December 2026)
+NEPAL SHOWROOM PRICES FOR JANUARY 2027 (last checked on 1 January 2027)
 Kaza Brown: Rs 10,13,000
 Slate Poppy Blue: Rs 10,18,000
 Slate Himalayan Salt: Rs 10,18,000

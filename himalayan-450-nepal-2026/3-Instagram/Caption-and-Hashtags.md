@@ -6,7 +6,7 @@ Hello bikers, and Happy New Year 2027! 🎆🏍️
 
 Royal Enfield Himalayan 450 in Nepal: is it worth more than Rs 10 lakh? 🇳🇵
 
-💰 Showroom prices for January 2027 (checked on 31 December)
+💰 Showroom prices for January 2027 (checked on 1 January)
 • Kaza Brown: Rs 10,13,000
 • Slate Poppy Blue: Rs 10,18,000
 • Slate Himalayan Salt: Rs 10,18,000
