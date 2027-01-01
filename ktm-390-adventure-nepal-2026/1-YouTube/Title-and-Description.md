@@ -4,7 +4,7 @@ KTM 390 Adventure Nepal Review 2027: Price, Features, Mileage, Service and Weak 
 
 # Description
 
-Hello bikers, and welcome to 2027! The KTM 390 Adventure costs Rs 11,39,900 in Nepal. Is it worth it? In this review we look at the price, the engine, features, mileage, servicing, warranty, spare parts, owner feedback and five weak points. The rivals come at the end.
+Hello bikers! 0 to 100 in just 5.8 seconds. But the KTM 390 Adventure costs Rs 11,39,900 in Nepal. Is it worth it, and what is new in 2027? In this review we look at the price, the engine, features, mileage, servicing, warranty, spare parts, owner feedback and five weak points. The rivals come at the end.
 
 NEPAL PRICES FOR JANUARY 2027 (last checked on 1 January 2027)
 KTM 390 Adventure: Rs 11,39,900
@@ -16,6 +16,12 @@ REAL COST IN NEPAL (please confirm before you pay)
 Yearly tax in Bagmati, 2083/84: Rs 12,000 (other provinces are a little different)
 Third-party insurance: about Rs 2,200 a year (new rates may come)
 Loan example: pay 40% first (about Rs 4,56,000), then about Rs 22,000 a month for 3 years at 10% interest. This is our calculation.
+
+WHAT IS NEW IN 2027?
+390 Adventure X (abroad): new 5-inch colour screen and a new black colour
+390 Adventure R (abroad): cruise control is now an optional extra
+KTM's global website shows both on its Nepal page, but with no price. The KTM Nepal site still lists only the current bike.
+The current bike in Nepal already has the colour screen and cruise control.
 
 MAIN SPECS
 Engine: 398.63 cc, single cylinder, twin cam, liquid cooled
@@ -37,34 +43,34 @@ Valve check: every 20,000 km
 
 CHAPTERS
 0:00 Is it worth it?
-0:30 Price in Nepal
-0:52 Tax, insurance and EMI
-1:34 The version sold in Nepal
-1:47 Engine
-2:06 Gears, 0 to 100 and ride modes
-2:23 ABS, traction and cruise control
-2:37 Suspension
-2:53 Ground clearance and wheels
-3:13 Brakes
-3:34 Display
-3:53 Mileage and range
-4:09 Servicing
-4:29 Warranty
-4:42 Repairs KTM called bikes back for
-5:04 Showrooms and spare parts
-5:18 Owner feedback
-5:33 Five weak points
-5:57 Should you wait for a 2027 model?
-6:15 Rivals
-6:58 Where it wins
-7:09 Verdict
+0:31 What is new in 2027?
+1:03 Price in Nepal
+1:25 Tax, insurance and EMI
+2:07 The version sold in Nepal
+2:20 Engine
+2:40 Gears, 0 to 100 and ride modes
+2:56 ABS, traction and cruise control
+3:10 Suspension
+3:26 Ground clearance and wheels
+3:46 Brakes
+4:07 Display
+4:26 Mileage and range
+4:42 Servicing
+5:02 Warranty
+5:15 Repairs KTM called bikes back for
+5:37 Showrooms and spare parts
+5:51 Owner feedback
+6:06 Five weak points
+6:30 Rivals
+7:13 Where it wins
+7:24 Verdict
 
 GOOD TO KNOW
 - KTM Nepal lists one version, and its official numbers match the S version. Seat height, ground clearance and wheel sizes are the maker's numbers for the S.
 - The 0 to 100 time (5.8 seconds) and mileage (27 km/l city, 35 km/l highway) are from magazine tests in India. The range is our calculation.
 - Owner feedback is from India.
 - We could not confirm the Nepal warranty terms, service cost, or the waiting time for spare parts. Please ask your showroom.
-- 2027 model: abroad, KTM updated the 390 Adventure X with a colour screen and a black colour. We found no change for the bike sold in Nepal.
+- We could not confirm a Nepal launch date or price for the 2027 X and R versions.
 
 Which one is yours? And which bike should we review next? Comment the bike name.
 

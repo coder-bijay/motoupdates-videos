@@ -24,7 +24,9 @@
 | About 390 km range | Calculated: 14.5 L x 26.94 km/l = 391 km on paper |
 | Himalayan 450 from Rs 10,13,000 | Royal Enfield Nepal |
 | CFMOTO 450MT: about Rs 12,70,000 (Rs 12,69,900), 44 hp, two cylinders, 17.5 L | Price: https://throttlenepal.com/bikes/cf-moto/450-mt/ . Specs: CFMOTO Nepal brochure |
-| 2027 390 Adventure X abroad: colour screen and black colour | KTM Japan, 15 December 2026: https://press.ktm.com |
+| 2027 390 Adventure X abroad: colour screen and black colour | KTM Japan: https://press.ktm.com/news-tft2027-ktm-390-adventure-x?id=254099&menueid=7004&l=japan |
+| 2027 390 Adventure R abroad: cruise control is now optional | BikeWale, 3 November 2026: https://www.bikewale.com/news/eicma-2026-ktm-390-adventure-range-updated/ |
+| 2027 X and R shown on KTM's global Nepal page, no price | https://www.ktm.com/en-np/models/adventure/2027-ktm-390-adventurex.html and .../2027-ktm-390-adventurer.html, opened 1 January 2027 |
 
 ## Not confirmed, and said so in the video
 - If the recalls apply to bikes in Nepal
